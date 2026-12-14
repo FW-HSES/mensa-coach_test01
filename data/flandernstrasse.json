@@ -1,177 +1,189 @@
 {
- "stand": "2026-12-11T07:38:02+01:00",
+ "stand": "2026-12-14T08:05:24+01:00",
  "tage": [
   {
-   "datum": "2026-12-07",
+   "datum": "2026-12-14",
    "wochentag": "Montag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Broccoli Kichererbsen Pfanne und Duftreis",
+     "name": "Schupfnudel-Pfanne mit Zucchini, Paprika und Chilidip",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 108.0,
-     "eiweiss_100g": 4.4,
-     "gesundheit": 8,
-     "kcal_portion": 600,
-     "begruendung": "Viel Gemüse, pflanzliches Protein, moderate Kohlenhydrate"
+     "kcal_100g": 95.0,
+     "eiweiss_100g": 2.9,
+     "gesundheit": 6,
+     "kcal_portion": 650,
+     "begruendung": "Kohlenhydratreich, Gemüse, scharfe Sauce, moderat."
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Käseknacker mit Paprikasauce und Pommes frites",
-     "preis_studierende": 4.9,
+     "name": "Allgäuer Käsespätzle mit Zwiebelschmelze",
+     "preis_studierende": 4.5,
      "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 222.0,
-     "eiweiss_100g": 8.5,
-     "gesundheit": 3,
-     "kcal_portion": 900,
-     "begruendung": "Stark verarbeitet, viel Fett, frittierte Beilage"
+     "vegetarisch": true,
+     "kcal_100g": 186.0,
+     "eiweiss_100g": 8.0,
+     "gesundheit": 4,
+     "kcal_portion": 750,
+     "begruendung": "Fettig, kohlenhydratreich, wenig Gemüse."
     }
    ]
   },
   {
-   "datum": "2026-12-08",
+   "datum": "2026-12-15",
    "wochentag": "Dienstag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Zartweizen-Pfanne mit Kürbis, Rosenkohl und Apfel",
+     "name": "Chili sin Carne und Reis",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 80.0,
-     "eiweiss_100g": 2.4,
-     "gesundheit": null,
-     "kcal_portion": null,
-     "begruendung": null
+     "kcal_100g": 131.0,
+     "eiweiss_100g": 7.6,
+     "gesundheit": 7,
+     "kcal_portion": 550,
+     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien."
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Ravioli Funghi Formaggio mit Kräuterrahmsauce",
-     "preis_studierende": 5.0,
-     "vegan": false,
-     "vegetarisch": true,
-     "kcal_100g": 28.0,
-     "eiweiss_100g": 0.4,
-     "gesundheit": 5,
-     "kcal_portion": 850,
-     "begruendung": "Gefüllte Pasta, Pilze, aber schwere Rahmsauce"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Paniertes Schollenfilet mit dänischer Remoulade und Bratkartoffeln",
-     "preis_studierende": 5.8,
+     "name": "Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel",
+     "preis_studierende": 5.4,
      "vegan": false,
      "vegetarisch": false,
-     "kcal_100g": 127.0,
-     "eiweiss_100g": 5.4,
+     "kcal_100g": 125.0,
+     "eiweiss_100g": 7.2,
      "gesundheit": 4,
-     "kcal_portion": 800,
-     "begruendung": "Panierte Fisch, Remoulade, frittierte Kartoffeln erhöhen Fett"
+     "kcal_portion": 850,
+     "begruendung": "Fettig, kalorienreich, traditionelle Beilagen, wenig Gemüse."
+    },
+    {
+     "kategorie": "Hauptgericht",
+     "name": "Ofenkartoffel mit veganem Sour Creme Dip und Salat",
+     "preis_studierende": 3.8,
+     "vegan": true,
+     "vegetarisch": true,
+     "kcal_100g": 88.0,
+     "eiweiss_100g": 1.9,
+     "gesundheit": 8,
+     "kcal_portion": 450,
+     "begruendung": "Ballaststoffreich, vegane Dip, frischer Salat."
     }
    ]
   },
   {
-   "datum": "2026-12-09",
+   "datum": "2026-12-16",
    "wochentag": "Mittwoch",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Geschwenkte Risoleekartoffeln mit grünen Bohnen und Paprika Dip",
+     "name": "Penne an Tomatensugo mit Kräutern",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 88.0,
-     "eiweiss_100g": 2.0,
-     "gesundheit": 6,
-     "kcal_portion": 700,
-     "begruendung": "Kartoffeln, Bohnen, aber cremiger Dip erhöht Fett"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Gemüse-Frikadelle mit Mango Curry Salsa und Country Potatoes",
-     "preis_studierende": 4.9,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 80.0,
-     "eiweiss_100g": 1.4,
-     "gesundheit": 5,
-     "kcal_portion": 800,
-     "begruendung": "Verarbeitete Frikadelle, süße Salsa, frittierte Kartoffeln"
-    },
-    {
-     "kategorie": "Hauptgericht",
-     "name": "Hähnchenbrustfilet Piccata Milanese mit Tomaten-Spaghetti",
-     "preis_studierende": 5.1,
-     "vegan": false,
-     "vegetarisch": false,
-     "kcal_100g": 152.0,
-     "eiweiss_100g": 8.0,
+     "kcal_100g": 158.0,
+     "eiweiss_100g": 4.6,
      "gesundheit": 7,
-     "kcal_portion": 720,
-     "begruendung": "Mageres Hähnchen, Tomatensauce, aber Weißmehlspaghetti"
+     "kcal_portion": 600,
+     "begruendung": "Tomatensugo, Kräuter, moderate Kalorien, wenig Protein."
+    },
+    {
+     "kategorie": "Hauptgericht",
+     "name": "Mini-Frühlingsrollen mit fruchtiger Currysauce und Duftreis",
+     "preis_studierende": 5.0,
+     "vegan": false,
+     "vegetarisch": true,
+     "kcal_100g": 150.0,
+     "eiweiss_100g": 2.7,
+     "gesundheit": 5,
+     "kcal_portion": 650,
+     "begruendung": "Frittierte Rollen, süße Sauce, moderate Kohlenhydrate."
+    },
+    {
+     "kategorie": "Hauptgericht",
+     "name": "Schweinegulasch mit Paprika und Spätzle",
+     "preis_studierende": 5.4,
+     "vegan": false,
+     "vegetarisch": false,
+     "kcal_100g": 127.0,
+     "eiweiss_100g": 10.4,
+     "gesundheit": 5,
+     "kcal_portion": 750,
+     "begruendung": "Fleisch, Paprika, Spätzle, moderate Nährstoffe."
     }
    ]
   },
   {
-   "datum": "2026-12-10",
+   "datum": "2026-12-17",
    "wochentag": "Donnerstag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Bandnudeln mit Rucola-Sonnenblumenkernpesto",
+     "name": "Grünkernragout mit Kichererbsen und Dinkelvollkornbrötchen",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 138.0,
-     "eiweiss_100g": 4.6,
-     "gesundheit": 6,
-     "kcal_portion": 650,
-     "begruendung": "Vollkornnudeln, gesunde Fette, wenig Protein"
+     "kcal_100g": 101.0,
+     "eiweiss_100g": 3.6,
+     "gesundheit": 9,
+     "kcal_portion": 550,
+     "begruendung": "Ballaststoffreich, pflanzliches Protein, Vollkorn."
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Hähnchenbrustfilet mit Champignonrahmsauce und Spätzle",
-     "preis_studierende": 5.3,
+     "name": "Gnocchi- Gemüsepfanne mit mariniertem Tofu und Tomatensauce",
+     "preis_studierende": 4.2,
+     "vegan": true,
+     "vegetarisch": true,
+     "kcal_100g": 238.0,
+     "eiweiss_100g": 6.9,
+     "gesundheit": 8,
+     "kcal_portion": 500,
+     "begruendung": "Vollwertig, Tofu, Gemüse, moderate Kohlenhydrate."
+    },
+    {
+     "kategorie": "Hauptgericht",
+     "name": "Köttbullar mit Rahmsauce ,Preiselbeeren und Salzkartoffeln",
+     "preis_studierende": 5.4,
      "vegan": false,
      "vegetarisch": false,
-     "kcal_100g": 115.0,
-     "eiweiss_100g": 8.7,
-     "gesundheit": 5,
-     "kcal_portion": 770,
-     "begruendung": "Cremige Sauce, Spätzle, reduziert gesunde Nährstoffe"
+     "kcal_100g": 108.0,
+     "eiweiss_100g": 4.2,
+     "gesundheit": 4,
+     "kcal_portion": 750,
+     "begruendung": "Fettig, kalorienreich, wenig Gemüse."
     }
    ]
   },
   {
-   "datum": "2026-12-11",
+   "datum": "2026-12-18",
    "wochentag": "Freitag",
    "gerichte": [
     {
      "kategorie": "Veganer Renner",
-     "name": "Sojageschnetzeltes indische Art und Duftreis",
+     "name": "Spaghetti mit Sojabolognese",
      "preis_studierende": 2.99,
      "vegan": true,
      "vegetarisch": true,
-     "kcal_100g": 121.0,
-     "eiweiss_100g": 5.7,
-     "gesundheit": null,
-     "kcal_portion": null,
-     "begruendung": null
+     "kcal_100g": 161.0,
+     "eiweiss_100g": 8.2,
+     "gesundheit": 8,
+     "kcal_portion": 600,
+     "begruendung": "Sojabohnen, Tomatensauce, moderate Kalorien, wenig Fett."
     },
     {
      "kategorie": "Hauptgericht",
-     "name": "Gebratenes Seelachsfilet mit Dill-Senfsauce und Kartoffelchips",
-     "preis_studierende": 5.4,
+     "name": "Paniertes Seelachsfilet mit Remouladensauce und Kartoffelsalat",
+     "preis_studierende": null,
      "vegan": false,
      "vegetarisch": false,
-     "kcal_100g": 421.0,
-     "eiweiss_100g": 23.5,
-     "gesundheit": 6,
-     "kcal_portion": 750,
-     "begruendung": "Fischprotein, aber frittierte Beilage erhöht Kalorien"
+     "kcal_100g": 187.0,
+     "eiweiss_100g": 6.7,
+     "gesundheit": 5,
+     "kcal_portion": 700,
+     "begruendung": "Panierte Fischfilet, cremige Sauce, wenig Gemüse."
     }
    ]
   }
