@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T08:05:24+01:00",
+ "stand": "2026-12-16T02:00:22+01:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -14,8 +14,8 @@
      "kcal_100g": 104.0,
      "eiweiss_100g": 2.8,
      "gesundheit": 6,
-     "kcal_portion": 600,
-     "begruendung": "Eisenreich, aber fettreich, wenig Gemüse."
+     "kcal_portion": 620,
+     "begruendung": "Leber, hoher Cholesterin, würziger Geschmack"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": true,
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 4,
-     "kcal_portion": 750,
-     "begruendung": "Fettig, kohlenhydratreich, wenig Gemüse."
+     "gesundheit": 5,
+     "kcal_portion": 720,
+     "begruendung": "Käsig, kalorienreich, wenig Gemüse"
     }
    ]
   },
@@ -45,7 +45,7 @@
      "eiweiss_100g": 7.6,
      "gesundheit": 7,
      "kcal_portion": 550,
-     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien."
+     "begruendung": "Pflanzlich, ballaststoffreich, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 4,
+     "gesundheit": 5,
      "kcal_portion": 850,
-     "begruendung": "Fettig, kalorienreich, traditionelle Beilagen, wenig Gemüse."
+     "begruendung": "Fettreich, traditionelle Beilagen, hohe Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
      "kcal_portion": 450,
-     "begruendung": "Ballaststoffreich, vegane Dip, frischer Salat."
+     "begruendung": "Backkartoffel, vegane Dip, viel Gemüse"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
      "gesundheit": 7,
-     "kcal_portion": 600,
-     "begruendung": "Tomatensugo, Kräuter, moderate Kalorien, wenig Protein."
+     "kcal_portion": 540,
+     "begruendung": "Vollkornpasta, tomatensugo, wenig Fett"
     },
     {
      "kategorie": "Hauptgericht",
@@ -97,9 +97,9 @@
      "vegetarisch": true,
      "kcal_100g": 96.0,
      "eiweiss_100g": 2.3,
-     "gesundheit": 3,
-     "kcal_portion": 500,
-     "begruendung": "Zuckerreich, wenig Protein, wenig Ballaststoffe."
+     "gesundheit": 6,
+     "kcal_portion": 480,
+     "begruendung": "Süß, milchig, wenig Protein"
     },
     {
      "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 3,
-     "kcal_portion": 800,
-     "begruendung": "Verarbeitetes Fleisch, frittierte Kartoffeln, hohe Kalorien."
+     "gesundheit": 4,
+     "kcal_portion": 820,
+     "begruendung": "Wurst, frittierte Kartoffeln, sehr kalorienreich"
     }
    ]
   },
@@ -128,8 +128,8 @@
      "kcal_100g": 101.0,
      "eiweiss_100g": 3.6,
      "gesundheit": 9,
-     "kcal_portion": 550,
-     "begruendung": "Ballaststoffreich, pflanzliches Protein, Vollkorn."
+     "kcal_portion": 600,
+     "begruendung": "Vollkorn, Hülsenfrüchte, hoher Ballaststoffgehalt"
     },
     {
      "kategorie": "Hauptgericht",
@@ -140,8 +140,8 @@
      "kcal_100g": 238.0,
      "eiweiss_100g": 6.9,
      "gesundheit": 8,
-     "kcal_portion": 500,
-     "begruendung": "Vollwertig, Tofu, Gemüse, moderate Kohlenhydrate."
+     "kcal_portion": 560,
+     "begruendung": "Tofu, Gemüse, moderate Kohlenhydrate"
     },
     {
      "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
      "vegetarisch": false,
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
-     "gesundheit": 3,
+     "gesundheit": 4,
      "kcal_portion": 800,
-     "begruendung": "Fettig, proteinreich, aber kalorienreich, wenig Gemüse."
+     "begruendung": "Frittierte Flügel, hohe Kalorien, wenig Gemüse"
     }
    ]
   },
@@ -170,8 +170,8 @@
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
      "gesundheit": 8,
-     "kcal_portion": 600,
-     "begruendung": "Sojabohnen, Tomatensauce, moderate Kalorien, wenig Fett."
+     "kcal_portion": 560,
+     "begruendung": "Vegane Bolognese, proteinreich, moderate Kalorien"
     },
     {
      "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
      "vegetarisch": false,
      "kcal_100g": 179.0,
      "eiweiss_100g": 6.2,
-     "gesundheit": 5,
-     "kcal_portion": 650,
-     "begruendung": "Frittierte Fischstäbchen, cremige Sauce, wenig Gemüse."
+     "gesundheit": 4,
+     "kcal_portion": 680,
+     "begruendung": "Frittiert, viel Fett, wenig Gemüse"
     }
    ]
   }
