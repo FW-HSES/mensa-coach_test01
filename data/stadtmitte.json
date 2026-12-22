@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T13:51:01+01:00",
+ "stand": "2026-12-22T13:32:38+01:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -14,8 +14,8 @@
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
      "gesundheit": 6,
-     "kcal_portion": 600,
-     "begruendung": "Kohlenhydratreich, wenig Fett, etwas Gemüse"
+     "kcal_portion": 550,
+     "begruendung": "Kohlenhydratreich, aber frische Rucola, moderate Kalorien."
     },
     {
      "kategorie": "Hauptgericht",
@@ -26,8 +26,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 4.7,
      "gesundheit": 4,
-     "kcal_portion": 650,
-     "begruendung": "Fettig, viel Kalorien, wenig Gemüse"
+     "kcal_portion": 800,
+     "begruendung": "Fettig, viel Kalorien, wenig Gemüse."
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 7,
-     "kcal_portion": 550,
-     "begruendung": "Gemüse, moderate Kalorien, ausgewogen"
+     "kcal_portion": 600,
+     "begruendung": "Vollwertig, Gemüse, moderate Kalorien."
     },
     {
      "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 5.6,
      "gesundheit": 3,
-     "kcal_portion": 750,
-     "begruendung": "Fettig, verarbeitet, hohe Kalorien"
+     "kcal_portion": 850,
+     "begruendung": "Sehr fettreich, stark verarbeitet, kalorienreich."
     }
    ]
   },
