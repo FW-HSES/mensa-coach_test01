@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T13:32:38+01:00",
+ "stand": "2026-12-23T13:07:52+01:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 3.2,
      "gesundheit": 6,
      "kcal_portion": 550,
-     "begruendung": "Kohlenhydratreich, aber frische Rucola, moderate Kalorien."
+     "begruendung": "Kohlenhydratreich, aber frische Rucola liefert Vitamine"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
-     "gesundheit": 5,
+     "gesundheit": 6,
      "kcal_portion": 650,
-     "begruendung": "Ausgewogen, Linsen, aber Saiten erhöhen Fett."
+     "begruendung": "Linsen gut, aber Spätzle und Wurst erhöhen Kalorien"
     }
    ]
   },
@@ -45,7 +45,7 @@
      "eiweiss_100g": 2.0,
      "gesundheit": 7,
      "kcal_portion": 600,
-     "begruendung": "Vollwertig, Gemüse, moderate Kalorien."
+     "begruendung": "Gemüsebasiert, moderate Kalorien, ausgewogenes Verhältnis"
     },
     {
      "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 5.6,
      "gesundheit": 3,
      "kcal_portion": 850,
-     "begruendung": "Sehr fettreich, stark verarbeitet, kalorienreich."
+     "begruendung": "Sehr fettreich, verarbeitet, viel Kohlenhydrate, wenig Gemüse"
     }
    ]
   },
