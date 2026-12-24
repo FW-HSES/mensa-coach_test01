@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T13:07:52+01:00",
+ "stand": "2026-12-24T13:16:33+01:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
-     "gesundheit": 6,
-     "kcal_portion": 550,
-     "begruendung": "Kohlenhydratreich, aber frische Rucola liefert Vitamine"
+     "gesundheit": 7,
+     "kcal_portion": 650,
+     "begruendung": "Kohlenhydratreich, aber frische Tomaten und Rucola erhöhen Nährwert"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 95.0,
      "eiweiss_100g": 4.7,
-     "gesundheit": 4,
-     "kcal_portion": 800,
-     "begruendung": "Fettig, viel Fleisch, kohlenhydratreich, wenig Gemüse"
+     "gesundheit": 5,
+     "kcal_portion": 750,
+     "begruendung": "Viel Fett und Kohlenhydrate, wenig Gemüse"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
-     "gesundheit": 7,
+     "gesundheit": 8,
      "kcal_portion": 600,
-     "begruendung": "Gemüsebasiert, moderate Kalorien, ausgewogenes Verhältnis"
+     "begruendung": "Gemüse, moderate Kohlenhydrate, ausgewogenes Nährstoffprofil"
     },
     {
      "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 131.0,
      "eiweiss_100g": 5.6,
-     "gesundheit": 3,
-     "kcal_portion": 850,
-     "begruendung": "Sehr fettreich, verarbeitet, viel Kohlenhydrate, wenig Gemüse"
+     "gesundheit": 4,
+     "kcal_portion": 900,
+     "begruendung": "Sehr fettreich, viel verarbeitetes Fleisch, wenig Gemüse"
     }
    ]
   },
