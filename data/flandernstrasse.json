@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T13:16:33+01:00",
+ "stand": "2026-12-25T13:01:58+01:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
-     "gesundheit": 7,
-     "kcal_portion": 650,
-     "begruendung": "Kohlenhydratreich, aber frische Tomaten und Rucola erhöhen Nährwert"
+     "gesundheit": 6,
+     "kcal_portion": 600,
+     "begruendung": "Kohlenhydratreich, moderate Sauce"
     },
     {
      "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 148.0,
      "eiweiss_100g": 6.6,
-     "gesundheit": 6,
-     "kcal_portion": 750,
-     "begruendung": "Linsen proteinreich, Spätzle kohlenhydratreich, Saiten fettreich"
+     "gesundheit": 7,
+     "kcal_portion": 650,
+     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 8,
-     "kcal_portion": 600,
-     "begruendung": "Gemüse, moderate Kohlenhydrate, ausgewogenes Nährstoffprofil"
+     "kcal_portion": 550,
+     "begruendung": "Vollkorn, wenig Fett, ballaststoffreich"
     },
     {
      "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 5.6,
      "gesundheit": 4,
-     "kcal_portion": 900,
-     "begruendung": "Sehr fettreich, viel verarbeitetes Fleisch, wenig Gemüse"
+     "kcal_portion": 800,
+     "begruendung": "Fettig, viel Kalorien, wenig Gemüse"
     }
    ]
   },
